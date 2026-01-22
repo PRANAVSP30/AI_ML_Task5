@@ -1,0 +1,1 @@
+{'Train feature shape': (820, 13), 'Test feature shape': (205, 13), 'Train target shape': (820,), 'Test target shape': (205,), 'Split ratio': '80% train / 20% test', 'Stratified': True}

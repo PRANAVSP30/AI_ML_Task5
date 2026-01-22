@@ -1,0 +1,1 @@
+{'True Negative (TN)': 70, 'False Positive (FP)': 30, 'False Negative (FN)': 8, 'True Positive (TP)': 97, 'Medical_Risk_Note': 'False Negatives are the most critical errors'}

@@ -1,0 +1,21 @@
+{
+    "Model": "Logistic Regression",
+    "Dataset": "Heart Disease Dataset",
+    "Train_Test_Split": "80% Train / 20% Test (Stratified)",
+    "Metrics": {
+        "Accuracy": 0.8146341463414634,
+        "Precision": 0.7637795275590551,
+        "Recall": 0.9238095238095239
+    },
+    "Confusion_Matrix": {
+        "TN": 70,
+        "FP": 30,
+        "FN": 8,
+        "TP": 97
+    },
+    "Risk_Interpretation": {
+        "Most_Critical_Error": "False Negative",
+        "Reason": "Missing a heart disease patient can be life-threatening",
+        "Metric_Priority": "Recall over Accuracy"
+    }
+}

@@ -1,0 +1,1 @@
+{'Model': 'Logistic Regression', 'Max Iterations': 1000, 'Training samples': 820, 'Number of features': 13}
