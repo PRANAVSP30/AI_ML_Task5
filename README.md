@@ -1,5 +1,5 @@
-# Task 5 — Risk-Aware Train–Test Split & Model Evaluation
-## AI & ML Internship
+# AI & ML Internship - Task 5
+## Risk-Aware Train–Test Split & Model Evaluation
 ### Submitted By: Pranav S P
 
 ---
@@ -24,6 +24,7 @@ Therefore, the evaluation prioritizes **recall over accuracy**.
 
 ##  Project Structure
 
+```
 AI_ML_Task5/
 │
 ├── data/
@@ -50,7 +51,7 @@ AI_ML_Task5/
 │   └── task5_risk_aware_evaluation.md
 │
 └── README.md
-
+```
 ---
 
 ##  Methodology
